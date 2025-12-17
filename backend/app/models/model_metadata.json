@@ -1,0 +1,12 @@
+{
+  "model_type": "MockHealthModel",
+  "roc_auc_score": 0.85,
+  "accuracy": 0.82,
+  "training_date": "2025-10-17T14:13:22.955509",
+  "features_used": [
+    "heart_rate",
+    "systolic_bp",
+    "diastolic_bp",
+    "temperature"
+  ]
+}

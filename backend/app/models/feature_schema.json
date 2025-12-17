@@ -1,0 +1,48 @@
+{
+  "required_columns": [
+    "heart_rate",
+    "systolic_bp",
+    "diastolic_bp",
+    "temperature"
+  ],
+  "column_types": {
+    "heart_rate": "float64",
+    "systolic_bp": "float64",
+    "diastolic_bp": "float64",
+    "temperature": "float64",
+    "spo2": "float64",
+    "respiratory_rate": "float64"
+  },
+  "feature_ranges": {
+    "heart_rate": {
+      "min": 40.0,
+      "max": 200.0,
+      "mean": 75.0
+    },
+    "systolic_bp": {
+      "min": 80.0,
+      "max": 200.0,
+      "mean": 120.0
+    },
+    "diastolic_bp": {
+      "min": 50.0,
+      "max": 120.0,
+      "mean": 80.0
+    },
+    "temperature": {
+      "min": 35.0,
+      "max": 40.0,
+      "mean": 36.8
+    },
+    "spo2": {
+      "min": 85.0,
+      "max": 100.0,
+      "mean": 98.0
+    },
+    "respiratory_rate": {
+      "min": 10.0,
+      "max": 30.0,
+      "mean": 16.0
+    }
+  }
+}
